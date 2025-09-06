@@ -17,6 +17,7 @@ pub mod databuf;
 pub mod drawing;
 pub mod error;
 pub mod file;
+pub mod rlgl;
 
 pub mod input;
 pub mod logging;
